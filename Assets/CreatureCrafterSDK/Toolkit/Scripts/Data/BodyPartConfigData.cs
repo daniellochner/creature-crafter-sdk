@@ -86,6 +86,7 @@ namespace DanielLochner.CreatureCrafter.SDK
             Stomp1,
             Stomp2,
             Stomp3,
+            Venom,
         }
     }
 }

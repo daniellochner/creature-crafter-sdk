@@ -23,7 +23,7 @@ namespace DanielLochner.CreatureCrafter.SDK
             { "jmy509hc", "Thicc Squiggle" },
             { "pud6ju94", "Wild" },
             { "ojg93gb6", "Worm Army" },
-            { "04mkgl6a", "Zebra" },
+            { "04mkgl6a", "Zebra Stripes" },
             { "87bhbxxz", "Zig Zag Spots" },
         };
 
