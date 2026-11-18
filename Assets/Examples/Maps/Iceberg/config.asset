@@ -19,5 +19,64 @@ MonoBehaviour:
   thumbnail: {fileID: 2800000, guid: b9d0d44e52ff24636916ac2abc853043, type: 3}
   linkedBodyParts: []
   linkedPatterns: []
-  bodyPartIds: []
-  patternIds: []
+  bodyPartIds:
+  - 6d40f881
+  - 7558dae3
+  - b833e367
+  - b57f8e9f
+  - 91abe704
+  - cb094b31
+  - 5d17211e
+  - 7010e789
+  - 6ccf2c11
+  - 0792f9d4
+  - 20631e51
+  - d651cf17
+  - 383e45f0
+  - 418837ff
+  - b74c101b
+  - 629086d8
+  - e57b22c7
+  - 97aa5a34
+  - a6a2fff1
+  - abe9792f
+  - 3c4fac87
+  - e5c19620
+  - 566dc418
+  - d19ec22e
+  - 86c8e614
+  - 74b21972
+  - daef3aaf
+  - 180f2f3a
+  - 1fa2fc4c
+  - 7a68d85b
+  - b286ca1b
+  - 0cf811cb
+  - 1d9f1dc0
+  - f8f22f60
+  - 6f213285
+  - 9fb65cc1
+  - 931bc00a
+  - 3def4f07
+  - 806fec2e
+  - 2db10985
+  - 1c0edef8
+  - f18fe783
+  - b60710d7
+  - ccc8a335
+  - a7dc3b8a
+  - ab99ic6e
+  - ca56d452
+  patternIds:
+  - j4lsp0cx
+  - 8h5mdlx9
+  - 56dpl323
+  - 5dpnx8hb
+  - 9dh5pmx2
+  - 04mkgl6a
+  - sdombg59
+  - ojg93gb6
+  - plu6ay67
+  - pud6ju94
+  - 9db5pkf9
+  - 3fp32im7

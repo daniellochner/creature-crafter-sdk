@@ -18,5 +18,10 @@ MonoBehaviour:
     high-quality screenshots of your creatures.
   bundleName: greenscreen
   thumbnail: {fileID: 2800000, guid: 6e46efc191565eb4288e48bfee242b1c, type: 3}
-  bodyPartIds: []
-  patternIds: []
+  bodyPartIds:
+  - f98efc8c
+  - 7d34ade5
+  - 3e8f2036
+  patternIds:
+  - 15jf0pjx
+  - jmy509hc

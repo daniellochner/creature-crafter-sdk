@@ -6,7 +6,7 @@ namespace DanielLochner.CreatureCrafter.SDK
 {
     public class UnlockableItemProxy : ProxyBehaviour
     {
-        public const float MinSpacing = 20f;
+        public const float MinSpacing = 10f;
 
         public string itemId;
 

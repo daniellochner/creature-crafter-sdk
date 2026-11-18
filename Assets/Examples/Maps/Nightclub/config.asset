@@ -17,5 +17,12 @@ MonoBehaviour:
   description: Grooooovy
   bundleName: nightclub
   thumbnail: {fileID: 2800000, guid: 6264558d241a23943a9b7a56536ab321, type: 3}
-  bodyPartIds: []
-  patternIds: []
+  bodyPartIds:
+  - 4f5da992
+  - 257c83e2
+  - 879081c3
+  - 8113e7bd
+  patternIds:
+  - 9djkl2pi
+  - dlp29fmv
+  - 87bhbxxz
