@@ -11,11 +11,11 @@ using UnityEngine.Rendering;
 public static class ProjectInit
 {
 	public const string SDKVersion = "1.9.6";
-	const string requiredVersion = "6000.3.27f2";
+	const string requiredVersion = "6000.3.28f1";
 
 	const string NavigationDefine = "UNITY_NAVIGATION";
 	const string NavigationMarkerType = "Unity.AI.Navigation.NavMeshSurface, Unity.AI.Navigation";
-	const string NavigationPackageSpec = "com.unity.ai.navigation@2.0.8";
+	const string NavigationPackageSpec = "com.unity.ai.navigation@2.0.16";
 	const string NavigationInstallSessionKey = "CreatureCreatorSDK.NavigationInstallRequested";
 
 	static AddRequest navigationInstallRequest;
