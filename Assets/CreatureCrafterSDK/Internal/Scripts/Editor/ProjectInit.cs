@@ -10,7 +10,7 @@ using UnityEngine.Rendering;
 [InitializeOnLoad]
 public static class ProjectInit
 {
-	public const string SDKVersion = "1.9.6";
+	public const string SDKVersion = "2.0.0";
 	const string requiredVersion = "6000.3.29f1";
 
 	const string NavigationDefine = "UNITY_NAVIGATION";
