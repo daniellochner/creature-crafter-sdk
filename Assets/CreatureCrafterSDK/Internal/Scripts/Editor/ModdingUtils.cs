@@ -43,6 +43,7 @@ public static class ModdingUtils
             return false;
         }
         Directory.CreateDirectory(itemPath);
+        AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
 
         string configPath = $"{ConvertGlobalPathToLocalPath(itemPath)}/config.asset";
         config.bundleName = itemName.ToLower().Replace(' ', '_');
